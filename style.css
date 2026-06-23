@@ -1,0 +1,22 @@
+
+p{
+    height:100px;
+    width:100px;
+    background-color: red;
+    border:2px solid black;
+    border-radius:10px;
+    position:fixed;
+    top:50px;
+    left:50px;
+    
+}
+/* <style>
+    *{
+        background-color: yellow;
+    }
+    #vasavi,p,b{
+        color:blue;
+        font-size:36px;
+        text-align:center;
+    }
+</style> *
